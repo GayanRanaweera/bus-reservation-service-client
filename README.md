@@ -18,7 +18,7 @@ Simple CLI client to interact with the Bus Reservation API.
 Edit `config.properties`:
 
 ```id="l1q9p0"
-base.url=http://localhost:8080/enactor-brs/api
+base.url=http://localhost:8080/enactor-brs/v1/api
 
 ---
 
